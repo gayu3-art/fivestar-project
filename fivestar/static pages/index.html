@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Grand Sapphire - A 5-star ultra-luxury hotel experience offering world-class facilities and breathtaking views.">
+    <title>Grand Sapphire | Ultra-Luxury 5-Star Hotel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">GRAND SAPPHIRE</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="review.html">Reviews</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <a href="booking.html" class="btn btn-outline">Book Stay</a>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p>Welcome to Absolute Elegance</p>
+            <h1>Beyond the Ordinary</h1>
+            <div class="btn-group">
+                <a href="gallery.html" class="btn btn-primary">Discover More</a>
+                <a href="facilities.html" class="btn btn-outline">Our Facilities</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">The Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Hotel Suite">
+                    <div class="gallery-overlay">
+                        <p>Ocean View Suites</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1544124499-58912cbddaad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Spa">
+                    <div class="gallery-overlay">
+                        <p>Holistic Wellness</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Bar">
+                    <div class="gallery-overlay">
+                        <p>Celestial Bar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="facilities" style="background: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">World-Class Facilities</h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <i class="fas fa-swimmer facility-icon"></i>
+                    <h3>Infinity Pool</h3>
+                    <p>Temperature-controlled infinity pool overlooking the horizon.</p>
+                </div>
+                <div class="facility-card">
+                    <i class="fas fa-spa facility-icon"></i>
+                    <h3>Luxury Spa</h3>
+                    <p>Award-winning spa therapies designed to rejuvenate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Grand Sapphire</h4>
+                    <p>Redefining luxury hospitality since 1995.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 Grand Sapphire Hotel.</div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nav = document.querySelector('nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) nav.classList.add('scrolled');
+                else nav.classList.remove('scrolled');
+            });
+        });
+    </script>
+</body>
+
+</html>
